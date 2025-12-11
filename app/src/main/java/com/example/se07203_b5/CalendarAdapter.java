@@ -113,7 +113,7 @@ public class CalendarAdapter extends RecyclerView.Adapter<CalendarAdapter.Calend
             super(itemView);
             tvDayOfMonth = itemView.findViewById(R.id.tvDayOfMonth);
             tvDayIncome = itemView.findViewById(R.id.tvDayIncome);
-            tvDayExpense = itemView.findViewById(R.id.tvDayExpense);
+            tvDayExpense = itemView.findViewById(R.id.tvDayExpense);    //@id/tvDayExpense
         }
     }
 }
